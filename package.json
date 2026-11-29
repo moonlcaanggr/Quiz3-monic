@@ -1,0 +1,24 @@
+{
+  "name": "qc-cypress",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000Q\u0000u\u0000i\u0000z\u0000-\u00001\u00003\u0000\r\u0000 \u0000#\u0000 \u0000Q\u0000u\u0000i\u0000z\u0000-\u00001\u00003\u0000\r\u0000 \u0000#\u0000 \u0000Q\u0000u\u0000i\u0000z\u0000-\u00001\u00003\u0000\r\u0000 \u0000#\u0000 \u0000Q\u0000u\u0000i\u0000z\u0000-\u00001\u00003\u0000\r\u0000 \u0000#\u0000 \u0000Q\u0000u\u0000i\u0000z\u0000-\u00001\u00003\u0000\r\u0000 \u0000",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moonlcaanggr/Quiz-13.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/moonlcaanggr/Quiz-13/issues"
+  },
+  "homepage": "https://github.com/moonlcaanggr/Quiz-13#readme",
+  "devDependencies": {
+    "cypress": "^16.4.0"
+  }
+}
