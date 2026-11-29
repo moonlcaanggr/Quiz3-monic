@@ -1,4 +1,4 @@
-﻿# Quiz-13
+﻿# Quiz-3
 
 Automation test pada web OrangeHRM bedasarkan test case pada quiz 2 menggunakan Cypress.
 
